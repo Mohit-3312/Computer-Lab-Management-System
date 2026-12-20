@@ -1,4 +1,6 @@
 import mongoose from "mongoose";
+import User from "./user.model.js";
+import Lab from "./lab.model.js";
 
 const partStatusEnum = ["active", "pending_repair", "under_repair"];
 
@@ -27,9 +29,9 @@ const computerSchema = new mongoose.Schema(
       trim: true,
     },
     labId: {
-      type: Number,
+      type: mongoose.Schema.Types.ObjectId,
+      ref: "Lab",
       required: true,
-      min: 1,
     },
     row: {
       type: Number,

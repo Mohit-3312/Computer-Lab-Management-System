@@ -1,5 +1,5 @@
-import timespan from "jsonwebtoken/lib/timespan";
 import mongoose from "mongoose";
+import Lab from "./lab.model.js";
 
 const userSchema = new mongoose.Schema(
   {

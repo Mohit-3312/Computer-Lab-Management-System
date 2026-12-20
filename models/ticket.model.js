@@ -1,5 +1,7 @@
 import mongoose from "mongoose";
-import computerModel from "./computer.model";
+import Compuet from "./computer.model.js";
+import Lab from "./lab.model.js";
+import User from "./user.model.js";
 
 const ticketSchema = new mongoose.Schema(
   {
